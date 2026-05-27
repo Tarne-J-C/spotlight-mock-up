@@ -10,6 +10,6 @@ This project is a lightweight prototype for experimenting with UI ideas.
 
 Open `index.html` in your browser to view the mock-up.
 
-## Liscense
+## License
 
 MIT
